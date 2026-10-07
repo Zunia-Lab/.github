@@ -14,7 +14,7 @@
 
 **Please do not report security vulnerabilities through public GitHub issues.**
 
-Email [security@zunialab.com](mailto:security@zunialab.com) with:
+Email [dev@zunialab.com](mailto:dev@zunialab.com) with:
 
 - Description of the vulnerability
 - Steps to reproduce
@@ -26,7 +26,7 @@ PGP key URL will be listed in `https://zunialab.com/.well-known/security.txt` wh
 
 We aim to acknowledge reports within 72 hours and provide a status update within 7 business days.
 
-General inquiries: [hello@zunialab.com](mailto:hello@zunialab.com).
+General inquiries: [zunialab@gmail.com](mailto:zunialab@gmail.com).
 
 ## Scope
 
