@@ -26,8 +26,8 @@
 | Repository | Description | Status |
 |------------|-------------|--------|
 | [zunia-website](https://github.com/Zunia-Lab/zunia-website) | Marketing site at [zunialab.com](https://zunialab.com) | In development |
-| [zunia-extension](https://github.com/Zunia-Lab/zunia-extension) | Browser extension (Chrome, Firefox, Edge, Safari) | In development |
-| [zunia-mobile](https://github.com/Zunia-Lab/zunia-mobile) | iOS and Android wallet (Flutter) | In development |
+| [zunia-extension](https://github.com/Zunia-Lab/zunia-extension) | Browser extension (Chrome, Firefox, Edge, Safari) | Live on [Chrome Web Store](https://chromewebstore.google.com/detail/zunia/ngokakoekdogobjmokipglbcclelgajk), [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/zunia-wallet/) and the [Mac App Store](https://apps.apple.com/app/zunia/id6816604128?mt=12) |
+| [zunia-mobile](https://github.com/Zunia-Lab/zunia-mobile) | iOS and Android wallet (Flutter) | Live on the [App Store](https://apps.apple.com/app/zunia-wallet/id6824444063) and [Google Play](https://play.google.com/store/apps/details?id=com.zunialab.wallet) |
 | [zunia-dashboard](https://github.com/Zunia-Lab/zunia-dashboard) | Web portfolio at wallet.zunialab.com | In development |
 | [zunia-docs](https://github.com/Zunia-Lab/zunia-docs) | Documentation at [docs.zunialab.com](https://docs.zunialab.com) | In development |
 | [zunia-chain-registry](https://github.com/Zunia-Lab/zunia-chain-registry) | Community chain metadata for Zunia wallet | Active |
